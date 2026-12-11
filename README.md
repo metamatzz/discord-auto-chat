@@ -175,13 +175,13 @@ typing_speed:
   max: 20                # maksimal durasi typing (detik)
 
 # true = reply dengan ping/mention, false = reply tanpa ping
-ping_on_reply: false
+ping_on_reply: true
 
 # Jeda antar topik percakapan (detik)
 next_conversation_delay: 15
 
 # true = ulangi terus dari awal, false = berhenti setelah semua topik selesai
-loop: true
+loop: false
 ```
 
 ### Cara ambil Channel ID
