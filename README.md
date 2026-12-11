@@ -290,7 +290,7 @@ Untuk **menghentikan bot**, tekan **Ctrl + C** di terminal.
 ## Struktur File
 
 ```
-discord-auto-chat-js/
+discord-auto-chat/
 ├── index.js              # Script utama bot
 ├── config.yaml           # Konfigurasi token, channel, delay (JANGAN di-share/commit)
 ├── config.yaml.example   # Template konfigurasi — salin ini menjadi config.yaml
