@@ -1,0 +1,32 @@
+# Salin file ini menjadi config.yaml, lalu isi dengan data kamu
+# cp config.yaml.example config.yaml
+
+# Token dua akun Discord kamu (lihat README.md cara mengambilnya)
+token:
+  - "TOKEN_AKUN_1_DISINI"
+  - "TOKEN_AKUN_2_DISINI"
+
+# ID channel Discord tempat bot akan bercakap
+channel_id:
+  - "ID_CHANNEL_DISINI"
+
+# Jeda sebelum mengetik — simulasi user membaca & berpikir (detik)
+delay_before_typing:
+  min: 45
+  max: 60
+
+# Simulasi durasi typing indicator
+typing_speed:
+  mode: "dynamic"        # "dynamic" atau "fixed"
+  speed_per_char_ms: 70
+  min: 12
+  max: 20
+
+# true = reply dengan ping/mention, false = tanpa ping
+ping_on_reply: true
+
+# Jeda antar topik percakapan (detik)
+next_conversation_delay: 15
+
+# true = ulangi terus, false = berhenti setelah semua topik selesai
+loop: false

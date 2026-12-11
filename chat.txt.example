@@ -1,0 +1,31 @@
+# Format percakapan:
+# - Gunakan "A." untuk Akun 1 dan "B." untuk Akun 2
+# - Pisahkan antar topik percakapan dengan "---"
+# - Baris yang diawali "#" adalah komentar, akan diabaikan
+#
+# Salin file ini: copy chat.txt.example chat.txt  (Windows)
+#                 cp chat.txt.example chat.txt     (Mac/Linux)
+# Lalu edit chat.txt sesuai percakapan yang kamu inginkan.
+
+A. Halo bro, lagi senggang gak sekarang?
+B. Santai aja nih bro, ada apa?
+A. Mau nanya soal project kemarin, udah sempat kamu cek?
+B. Udah barusan gue intip, overall keren tinggal dipoles dikit.
+A. Mantap! Makasih ya udah bantu review.
+B. Siip, kabarin kalau ada apa-apa lagi!
+
+---
+
+A. Pagi bro! Gimana progres hari ini?
+B. Pagi! Baru selesai sarapan, mau lanjut coding nih.
+A. Wih mantap, jangan lupa kopi biar makin fokus wkwk.
+B. Pastinya haha, gaspol!
+
+---
+
+A. Eh btw lo udah tau belum soal update kemarin?
+B. Yang mana nih, banyak banget updatenya belakangan ini.
+A. Yang fitur baru itu loh, lumayan berguna kayaknya.
+B. Oh itu! Udah cobain sih, emang oke.
+A. Bener kan? Gue langsung pake dari kemarin.
+B. Hahaha cepet banget, gue baru mau coba lebih dalam.
