@@ -62,8 +62,8 @@ Jika muncul angka versi (contoh: `v20.11.0` dan `10.2.4`), berarti Node.js sudah
 Jika sudah punya Git terinstall:
 
 ```powershell
-git clone https://github.com/username/discord-auto-chat-js.git
-cd discord-auto-chat-js
+git clone https://github.com/metamatzz/discord-auto-chat.git
+cd discord-auto-chat
 ```
 
 ### Install Dependencies
